@@ -1,0 +1,15 @@
+{
+  "name": "photora-platform",
+  "version": "1.0.0",
+  "description": "PHOTORA – Public Photography Awareness: Educational legal awareness platform focused on Indian laws",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "db:export-sql": "node server/src/export-mysql.js"
+  }
+}

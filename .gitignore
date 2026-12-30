@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+client/dist/
+
+# Environment & secrets
+.env
+server/.env
+
+# Local SQLite database runtime files
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+
+# Separate cloned template repository (contains its own .git/)
+Common-Template/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
